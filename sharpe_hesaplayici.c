@@ -34,7 +34,7 @@ int main() {
 
     // Standart sapmanın sıfır olup olmadığını kontrol etme 
     if (standart_sapma == 0) {
-        printf("\nUYARI: Standart sapma (risk) sıfır olamaz. Hesaplama yapilamadı.\n");
+        printf("\nUYARİ: Standart sapma (risk) sifir olamaz. Hesaplama yapilamadi.\n");
         return 1; // Hata kodu ile çıkış
     }
 
